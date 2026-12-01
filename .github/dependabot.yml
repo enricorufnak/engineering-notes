@@ -1,11 +1,12 @@
-# Weekly version updates (launch check S13). Added by the daily repo guard; adjust freely, it is never overwritten.
+# Monthly version updates (launch check S13). Added by the daily repo guard; adjust freely, it is never overwritten.
 version: 2
 updates:
   - package-ecosystem: github-actions
     directories:
       - "/"
     schedule:
-      interval: weekly
+      interval: monthly
+      timezone: Europe/Berlin
     assignees: ["enricorufnak"]
     commit-message:
       prefix: ci
