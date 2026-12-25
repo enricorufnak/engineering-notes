@@ -9,6 +9,13 @@
     "deny": [
       "Read(.env)",
       "Read(.env.*)",
+      "Read(.netrc)",
+      "Read(auth.json)",
+      "Read(*.pem)",
+      "Read(*.key)",
+      "Read(*.ppk)",
+      "Read(*.p12)",
+      "Read(*.pfx)",
       "Read(!.env.example)"
     ]
   }
